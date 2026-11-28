@@ -1,0 +1,41 @@
+
+# ==========================================
+# SmartAttend - Python Dependencies
+# ==========================================
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Face Recognition
+insightface
+onnxruntime
+opencv-python
+numpy
+
+# Image Processing
+Pillow
+
+# File Upload Support
+python-multipart
+
+# Authentication and Security
+pwdlib[argon2]
+PyJWT
+
+# HTTP Requests
+requests
+
+# Environment Configuration
+python-dotenv
+
+# Testing
+pytest
+httpx
